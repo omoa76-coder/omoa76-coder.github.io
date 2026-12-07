@@ -1,0 +1,25 @@
+name: Deploy site build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply build
+        run: |
+          set -euo pipefail
+          cat _deploy/chunk-* | base64 -d > /tmp/payload.tar.gz
+          tar xzf /tmp/payload.tar.gz -C .
+          rm -rf _deploy
+          ls -l index.html en/index.html styles.css
+      - name: Commit
+        run: |
+          git config user.name "omoa76-coder"
+          git config user.email "omoa76-coder@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "Replace campaign case study with Nour Kids rewrite" && git push; fi
