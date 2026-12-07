@@ -924,3 +924,78 @@ p{ margin:0; }
    امسح no-results من كلاس <body> وهو بيرجع هو ولينكه في الناف. */
 body.no-results #results,
 body.no-results .nav a[href="#results"]{ display:none; }
+
+/* ============================================================
+   مبدّل اللغة + اللوجو الجديد
+   ============================================================ */
+
+.lang-switch{
+  direction:ltr;
+  display:flex;
+  align-items:center;
+  gap:2px;
+  padding:3px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:#fff;
+  flex:0 0 auto;
+}
+.lang-switch a{
+  font-family:var(--font-en);
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.06em;
+  color:var(--muted);
+  padding:5px 9px;
+  border-radius:999px;
+  line-height:1;
+}
+.lang-switch a.is-current{ background:var(--blue); color:#fff; }
+.lang-switch a:not(.is-current):hover{ color:var(--ink); background:var(--soft); }
+
+.brand-mark{ width:64px; height:auto; margin:4px 8px 4px 0; }
+html[dir="ltr"] .brand-mark{ margin:4px 0 4px 8px; }
+
+.hero-card-inner img.hero-lockup{
+  width:min(320px, 100%);
+  max-width:520px;
+  height:auto;
+  margin:0 auto;
+}
+
+/* اللوجو على خلفية بيلا في الفوتر — اللوجو أبيض الخلفية، فبيتقفل في شيب أبيض */
+.footer-brand img{
+  background:#fff;
+  border-radius:5px;
+  padding:3px;
+  opacity:1;
+}
+
+/* ============================================================
+   الصفحة الإنجليزية — LTR
+   ============================================================ */
+
+html[dir="ltr"] body{
+  font-family:var(--font-en);
+  font-size:16.5px;
+  line-height:1.8;
+}
+html[dir="ltr"] h1,
+html[dir="ltr"] h2,
+html[dir="ltr"] h3,
+html[dir="ltr"] h4{ letter-spacing:-.02em; }
+html[dir="ltr"] .nav a::after{ transform-origin:left; }
+html[dir="ltr"] .funnel li:not(:last-child)::after{ content:"→"; }
+html[dir="ltr"] .study-kicker{ font-family:var(--font-en); }
+html[dir="ltr"] .hero-lead{ max-width:46ch; }
+html[dir="ltr"] .about-copy p{ max-width:58ch; }
+html[dir="ltr"] .contact-sub{ max-width:36ch; }
+html[dir="ltr"] .spec-label{ min-width:92px; }
+html[dir="ltr"] .nums-head,
+html[dir="ltr"] .num-row{ grid-template-columns:150px 165px 1fr; }
+html[dir="ltr"] .num-basis{ line-height:1.7; }
+html[dir="ltr"] .plan-src{ line-height:1.8; }
+
+@media (max-width:760px){
+  html[dir="ltr"] .num-row{ grid-template-columns:1fr; }
+}
