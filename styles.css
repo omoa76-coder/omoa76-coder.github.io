@@ -1438,3 +1438,6 @@ html[dir="ltr"] .plan-src{ line-height:1.8; }
   .r-table{ font-size:11.5px; }
   .r-table th,.r-table td{ padding:6px 5px; }
 }
+
+/* ---- سطر صغير في آخر البلوك ---- */
+.case-tag{ margin:16px 0 0; font-size:10.5px; line-height:1.5; color:var(--muted); text-align:start; }
