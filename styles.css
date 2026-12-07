@@ -999,3 +999,16 @@ html[dir="ltr"] .plan-src{ line-height:1.8; }
 @media (max-width:760px){
   html[dir="ltr"] .num-row{ grid-template-columns:1fr; }
 }
+
+/* ---------- لينكات السوشيال في الفوتر ---------- */
+.footer-social{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 18px;
+  font-size:.78rem;
+}
+.footer-social a{ color:#8FA9C6; transition:color .18s ease; }
+.footer-social a:hover{ color:#fff; }
+
+/* كارت الواتساب بياخد العرض كله، وبعده السوشيال 2×2 */
+.contact-list li:first-child{ grid-column:1 / -1; }
