@@ -432,57 +432,6 @@ p{ margin:0; }
 }
 .work-link:hover{ border-bottom-color:var(--blue); }
 
-/* ---------- سفرة ونص ---------- */
-
-.work-mini{
-  display:grid;
-  grid-template-columns:.9fr 1.1fr;
-  gap:44px;
-  align-items:center;
-  margin-top:72px;
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:32px;
-  background:linear-gradient(180deg,#FCFDFF,#fff);
-}
-.work-mini h3{ font-size:clamp(1.5rem, 2.4vw, 1.9rem); margin-bottom:12px; }
-
-/* ---------- بلاسهولدرز ---------- */
-
-.placeholder{
-  aspect-ratio:16 / 10;
-  border-radius:14px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  gap:14px;
-  text-align:center;
-  padding:28px;
-}
-.placeholder .ph-mark{
-  font-weight:800;
-  font-size:clamp(1.6rem, 3vw, 2.2rem);
-  line-height:1.2;
-}
-.placeholder .ph-line{
-  width:44px;
-  height:3px;
-  border-radius:2px;
-}
-.placeholder .ph-sub{
-  font-size:.78rem;
-  letter-spacing:.06em;
-  font-weight:600;
-}
-.placeholder--sofra{
-  background:#FBF1DE;
-  color:#6B2A1A;
-  border:1px solid #EAD9BE;
-}
-.placeholder--sofra .ph-line{ background:#C05A33; }
-.placeholder--sofra .ph-sub{ color:#8A4A2E; }
-
 /* ---------- عني ---------- */
 
 .about{
@@ -603,7 +552,6 @@ p{ margin:0; }
   .study + .study{ margin-top:56px; }
   .study--flip .study-media{ order:0; }
   .study--flip .study-copy{ order:0; }
-  .work-mini{ grid-template-columns:1fr; gap:28px; margin-top:56px; }
 
   .section{ padding:64px 0; }
   .section-head{ margin-bottom:32px; }
@@ -640,7 +588,6 @@ p{ margin:0; }
   .service{ padding:26px 22px 24px; }
   .steps{ grid-template-columns:1fr; }
   .study-media .media-lead img{ aspect-ratio:4 / 3; }
-  .work-mini{ padding:22px; }
   .contact-list{ grid-template-columns:1fr; }
   .about-card{ padding:22px; }
   .spec-row{ flex-wrap:wrap; gap:10px; }
