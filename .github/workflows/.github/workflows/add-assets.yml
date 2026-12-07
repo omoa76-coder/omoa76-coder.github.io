@@ -1,0 +1,27 @@
+name: Add image assets
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download images from the existing deploy
+        run: |
+          set -euo pipefail
+          mkdir -p assets
+          base="https://omaradel-portfolio.netlify.app/assets"
+          for f in mood-applications.jpg apple-touch-icon.png mood-bags.jpg favicon.png sah-typography.png logo-mono.png sah-construction.png mood-pattern.jpg mood-variations.jpg sah-clearspace.png sah-variations.jpg sah-mockup.jpg mood-construction.jpg; do
+            curl -fsSL "$base/$f" -o "assets/$f"
+          done
+          ls -l assets
+      - name: Commit images
+        run: |
+          git config user.name "omoa76-coder"
+          git config user.email "omoa76-coder@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "Add image assets" && git push; fi
