@@ -442,6 +442,43 @@ footer{background:var(--navy);color:#8fa9cc;padding:34px 0;border-top:1px solid 
   .brand small{display:none}
 }
 
+/* ---- كيس ستادي حقيقي (أول بلوك في قسم المشاريع) ---- */
+#projects .real .case-band{background:radial-gradient(700px 260px at 85% -30%,rgba(23,182,232,.5),transparent 70%),linear-gradient(135deg,var(--navy2),var(--navy3))}
+#projects .real-badge{font-family:'Cairo';font-size:11.5px;font-weight:800;color:#062b18;background:#8ff0bb;border-radius:999px;padding:4px 11px;margin-inline-end:10px;white-space:nowrap}
+#projects .real-part{display:flex;align-items:center;gap:10px;margin:34px 0 16px;padding-top:22px;border-top:1px solid var(--line)}
+#projects .real-part:first-of-type{margin-top:0;padding-top:0;border-top:0}
+#projects .real-part span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--navy2);color:#fff;font-family:'Cairo';font-size:13px;font-weight:900;flex:0 0 auto}
+#projects .real-part b{font-family:'Cairo';font-size:17px;font-weight:900;color:var(--head)}
+#projects .flow{list-style:none;margin:0 0 8px;padding:0;display:grid;justify-items:stretch}
+#projects .flow-step{display:grid;grid-template-columns:minmax(110px,170px) minmax(140px,1fr) auto;align-items:center;gap:8px 22px;padding:16px 22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,var(--tint),var(--surface))}
+#projects .flow-num{font-family:'Cairo';font-size:30px;font-weight:900;line-height:1.1;color:var(--blue-ink);font-variant-numeric:tabular-nums;direction:ltr;text-align:start}
+#projects .flow-num small{font-size:.45em;font-weight:800;color:var(--muted);margin-inline-start:4px}
+#projects .flow-txt b{display:block;font-family:'Cairo';font-size:16px;font-weight:800;color:var(--head)}
+#projects .flow-detail{font-size:13.5px;line-height:1.8;color:var(--muted);text-align:end;font-variant-numeric:tabular-nums}
+#projects .flow-arrow{justify-self:center;padding:6px 0;color:var(--cyan);font-size:15px;line-height:1;font-weight:900}
+#projects .flow-step.flow-end{border-color:#9fd3ff;background:linear-gradient(135deg,rgba(30,111,242,.12),rgba(23,182,232,.1))}
+#projects .flow-step.flow-end .flow-num{color:var(--head)}
+#projects .real-close{margin-top:18px;padding:18px 22px;border-radius:16px;background:var(--navy2);color:#dceaff;font-family:'Cairo';font-size:16px;font-weight:700;line-height:1.9}
+#projects .real-close b{color:#8ff0bb;font-weight:900}
+#projects .real-side{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center;margin-top:16px;padding:16px 20px;border:1px dashed var(--line);border-radius:16px;background:var(--surface)}
+#projects .real-side .rs-num{font-family:'Cairo';font-size:22px;font-weight:900;color:var(--head);font-variant-numeric:tabular-nums;direction:ltr;white-space:nowrap}
+#projects .real-side .rs-txt{font-size:13.5px;line-height:1.85;color:var(--muted)}
+#projects .real-side .rs-txt b{display:block;font-family:'Cairo';font-size:12px;font-weight:800;color:var(--blue-ink);margin-bottom:2px}
+#projects .real-live{display:flex;align-items:center;gap:9px;margin-top:20px;padding:14px 18px;border-radius:14px;background:rgba(26,154,76,.1);border:1px solid rgba(26,154,76,.28);font-size:14px;line-height:1.8;color:var(--ink)}
+#projects .real-live i{width:9px;height:9px;border-radius:50%;background:var(--wa);flex:0 0 auto;box-shadow:0 0 0 4px rgba(26,154,76,.16)}
+#projects .real-live b{color:#0f6b34;font-weight:800}
+@media(max-width:900px){
+  #projects .flow-step{grid-template-columns:minmax(90px,130px) 1fr;gap:4px 16px;padding:14px 18px}
+  #projects .flow-detail{grid-column:2;text-align:start}
+}
+@media(max-width:600px){
+  #projects .flow-step{grid-template-columns:1fr;gap:2px;padding:14px 16px}
+  #projects .flow-num{font-size:26px}
+  #projects .flow-detail{grid-column:1;text-align:start}
+  #projects .real-side{grid-template-columns:1fr;gap:4px}
+  #projects .real-close{font-size:15px;padding:16px}
+  #projects .real-part b{font-size:16px}
+}
 </style>
 </head>
 <body>
@@ -621,9 +658,105 @@ footer{background:var(--navy);color:#8fa9cc;padding:34px 0;border-top:1px solid 
     <div class="sec-head reveal">
       <span class="kicker">المشاريع</span>
       <h2>تلات مشاريع،<br>من البريف للرقم</h2>
-      <p>حملة حضانة على 60 يوم، وإطلاق كافيه على 30 ألف جنيه، وهوية MOOD كاملة. جوه كل مشروع الفكرة، والجمهور، والفلوس، واللي اتعمل فعلًا — والأرقام اللي متوقعة مكتوب جنبها إنها متوقعة، مش نتايج.</p>
+      <p>حملة حضانة على 60 يوم، وإطلاق كافيه على 30 ألف جنيه، وهوية MOOD كاملة. جوه كل مشروع الفكرة، والجمهور، والفلوس، واللي اتعمل فعلًا، والأرقام اللي متوقعة مكتوب جنبها إنها متوقعة مش نتايج. وفوق التلاتة كيس ستادي حقيقي لعميل شغال، بأرقامه من مدير الإعلانات.</p>
     </div>
     <div class="cs">
+    <article class="case real reveal">
+        <header class="case-band">
+          <p class="case-kicker"><span class="real-badge">نتايج حقيقية</span>كيس ستادي · عميل شغال دلوقتي</p>
+          <h3>كارت خصم طبي، من الخطة للرقم</h3>
+          <p class="case-meta">مصر، كل المحافظات، <span dir="ltr">5</span> أيام من الشغل، والحملة مكمّلة</p>
+        </header>
+
+        <div class="case-body">
+          <p class="case-lead">
+            عميل في مجال الرعاية الطبية، أول حملة ممولة على حساب جديد. تحت التلات أجزاء: الخطة اللي اتنفذت، ونتايج أول <span dir="ltr">5</span> أيام، وحالة المشروع دلوقتي. كل رقم من مدير إعلانات العميل زي ما هو، والاسم مش منشور.
+          </p>
+
+          <div class="real-part"><span>١</span><b>الخطة اللي اتنفذت</b></div>
+
+          <div class="case-grid">
+            <div class="case-block">
+              <h4>الجمهور</h4>
+              <p>كل محافظات مصر، والفرد أو الأسرة. الاشتراك بيغطي أب وأم وابن أو ابنة، فالإعلان بيكلم اللي بيدفع عن البيت كله، مش حد لوحده.</p>
+              <p>الحساب إعلاني جديد باسم العميل، فالشغل كله على العرض نفسه: السعر، والتغطية، والتخفيضات.</p>
+            </div>
+            <div class="case-block">
+              <h4>العرض</h4>
+              <p><b><span dir="ltr">500</span> جنيه للفرد أو للأسرة</b>، سنوي. وجواه: سجل طبي، متابعة دورية، كارت <span dir="ltr">QR</span> بيوري لمقدم الخدمة اسم العضو وحالة الاشتراك بس، وتخفيضات لحد <span dir="ltr">70%</span>، وكشوفات مجانية، وتطبيق على المتجرين.</p>
+              <p>التغطية كل المحافظات، وده الفرق اللي بيفصل العرض عن كروت أونلاين بتشتغل في محافظة أو اتنين.</p>
+            </div>
+          </div>
+
+          <div class="case-section">
+            <h4>الميزانية والحملة</h4>
+            <div class="adsets">
+              <div class="adset">
+                <div class="adset-top"><b>حملة واحدة، هدفها رسائل واتساب</b><span><span dir="ltr">300</span> جنيه/يوم</span></div>
+                <p>فيسبوك بس، والحساب باسم العميل. ميزانية البداية <b><span dir="ltr">300</span> جنيه في اليوم لمدة أسبوعين</b>، وتزيد <span dir="ltr">600</span> لو الأرقام مشّية. الإعلان بيبيع محادثة، والبيع الحقيقي بيحصل في الواتساب، فمفيش لينك دفع في الإعلان نفسه.</p>
+              </div>
+              <div class="adset">
+                <div class="adset-top"><b>أد سِت 1 · السعر والتغطية</b><span>الزاوية الأولى</span></div>
+                <p><span dir="ltr">500</span> جنيه للفرد أو للأسرة، وكل المحافظات. الزاوية دي بتكلم اللي بيقارن السعر وبيسأل عن التغطية.</p>
+              </div>
+              <div class="adset">
+                <div class="adset-top"><b>أد سِت 2 · التخفيضات</b><span>الزاوية التانية</span></div>
+                <p>خصم لحد <span dir="ltr">70%</span> وكشوفات مجانية. دي الزاوية اللي بتتكلم عن اللي بيتوفّر مش اللي بيتدفع.</p>
+              </div>
+              <div class="adset">
+                <div class="adset-top"><b>أد سِت 3 · من غير موافقات</b><span>الزاوية التالتة</span></div>
+                <p>من غير موافقات ومن غير حد لعدد المرات. دي الزاوية اللي بتقفل الاعتراض اللي بيمنع المحادثة قبل ما تبدأ.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-section">
+            <h4>الفانل</h4>
+            <ol class="funnel"><li>إعلان فيسبوك</li><li>محادثة واتساب</li><li>اشتراك</li></ol>
+            <p class="case-note"><b>مؤشر الحكم:</b> تكلفة الاشتراك، مش تكلفة الرسالة. السقف اللي حطيناه في الدراسة <span dir="ltr">200</span> جنيه للاشتراك، وأي رقم فوقه معناه إن الحملة تتظبط أو تتقفل.</p>
+          </div>
+
+          <div class="real-part"><span>٢</span><b>نتايج أول 5 أيام</b></div>
+
+          <ol class="flow">
+            <li class="flow-step">
+              <span class="flow-num"><span dir="ltr">28,036</span></span>
+              <span class="flow-txt"><b>ظهور</b></span>
+              <span class="flow-detail">وصل منهم <span dir="ltr">17,666</span> شخص</span>
+            </li>
+            <li class="flow-arrow" aria-hidden="true">↓</li>
+            <li class="flow-step">
+              <span class="flow-num"><span dir="ltr">105</span></span>
+              <span class="flow-txt"><b>محادثة واتساب</b></span>
+              <span class="flow-detail"><span dir="ltr">0.4%</span> من الظهور · المحادثة بـ<span dir="ltr">6.51</span> جنيه</span>
+            </li>
+            <li class="flow-arrow" aria-hidden="true">↓</li>
+            <li class="flow-step">
+              <span class="flow-num"><span dir="ltr">24</span></span>
+              <span class="flow-txt"><b>اشتراك</b></span>
+              <span class="flow-detail"><span dir="ltr">23%</span> من المحادثات · الاشتراك بـ<span dir="ltr">68</span> جنيه</span>
+            </li>
+            <li class="flow-arrow" aria-hidden="true">↓</li>
+            <li class="flow-step flow-end">
+              <span class="flow-num"><span dir="ltr">12,000</span> <small>جنيه</small></span>
+              <span class="flow-txt"><b>اللي دخل</b></span>
+              <span class="flow-detail"><span dir="ltr">24</span> اشتراك × <span dir="ltr">500</span> جنيه سعر الاشتراك</span>
+            </li>
+          </ol>
+
+          <p class="real-close">الصرف <span dir="ltr">1,637</span> جنيه، واللي دخل <span dir="ltr">12,000</span>. <b>الصرف رجع 7 أضعاف.</b></p>
+
+          <div class="real-side">
+            <span class="rs-num"><span dir="ltr">634</span> <small>متابع</small></span>
+            <span class="rs-txt"><b>وزاوية تانية من نفس الحساب</b>إعلان المتابعات جاب <span dir="ltr">634</span> متابع بـ<span dir="ltr">0.76</span> جنيه للمتابع. متابع مش عميل، والفرق ده هو اللي بيفصل بين حملة بتكبّر صفحة وحملة بتجيب فلوس.</span>
+          </div>
+
+          <div class="real-part"><span>٣</span><b>المشروع لسه شغال</b></div>
+          <div class="real-live"><i></i><span><b>الأرقام دي لحد يوم 5 من الحملة.</b> الحملة مكمّلة، والقراءة الجاية على تكلفة الاشتراك مش على عدد المحادثات.</span></div>
+        </div>
+      </article>
+
+
 <article class="case reveal">
         <header class="case-band">
           <p class="case-kicker"><span class="case-num">01</span>حملة إعلانية · ميديا باينج</p>
